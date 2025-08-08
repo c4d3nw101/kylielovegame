@@ -1,0 +1,596 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!doctype html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="utf-8" /&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" /&gt;</p>
+<p class="p1">&lt;title&gt;For Kylie — I Love You 💜&lt;/title&gt;</p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>:root{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--purple1:#3b0b5a;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--purple2:#7b2cbf;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--accent:#ff66b2;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--glass: rgba(255,255,255,0.08);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>html,body{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height:100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin:0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(135deg,var(--purple1),var(--purple2));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>-webkit-font-smoothing:antialiased;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>-webkit-touch-callout:none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>-webkit-user-select:none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>user-select:none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.wrap{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>flex-direction:column;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>align-items:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap:10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:18px 12px 28px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>max-width:900px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin:0 auto;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-sizing:border-box;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>header{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-align:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow: 0 6px 24px rgba(0,0,0,0.25);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>backdrop-filter: blur(6px);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>h1{ margin:0; font-size:20px; letter-spacing:0.2px; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>p.lead{ margin:6px 0 0; font-size:13px; opacity:0.95; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* canvas container responsive */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.canvas-ctr{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>max-width:420px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>aspect-ratio: 9/16; /* phone portrait */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(180deg, rgba(255,255,255,0.02), transparent);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:16px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-sizing:border-box;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow: 0 10px 30px rgba(0,0,0,0.35);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position:relative;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>overflow:hidden;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>canvas{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height:100%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:block;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background-image: radial-gradient(circle at 10% 10%, rgba(255,255,255,0.02), transparent 10%),</p>
+<p class="p1"><span class="Apple-converted-space">                      </span>url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&amp;w=1600&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.0.3&amp;s='); /* subtle floral */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background-size: 140% ;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background-position: center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>touch-action: none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* controls overlay */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.controls{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position:absolute;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>left:50%;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>transform:translateX(-50%);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>bottom:14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap:12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>align-items:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>pointer-events:none; /* allow canvas touches to override unless buttons are tapped */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.btn{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>pointer-events:auto;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:var(--glass);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>backdrop-filter: blur(6px);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:999px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:8px 12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size:14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border:1px solid rgba(255,255,255,0.06);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:#fff;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:inline-flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap:8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>align-items:center;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dpad{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>width:110px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>height:110px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:14px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:grid;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>grid-template-columns: repeat(3,1fr);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>grid-template-rows: repeat(3,1fr);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap:6px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-sizing:border-box;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>pointer-events:auto;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.dpad button{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:transparent;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border:0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size:18px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:rgba(255,255,255,0.95);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opacity:0.95;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.invisible{ visibility:hidden; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>.hud{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>position:absolute;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>top:12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>left:12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:flex;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>gap:8px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>align-items:center;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.pill{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background: rgba(0,0,0,0.18);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:999px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:6px 10px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size:13px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>pointer-events:auto;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border:1px solid rgba(255,255,255,0.04);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* footer note */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.note{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>font-size:12px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>opacity:0.95;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>text-align:center;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin-top:6px;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>/* small responsive tweaks */</p>
+<p class="p1"><span class="Apple-converted-space">  </span>@media (min-width:600px){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.canvas-ctr{ max-width:420px; aspect-ratio:9/16; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="wrap"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h1&gt;For Kylie — My Tulip 🌷&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="lead"&gt;Every rose I collect is a little "I love you." Play and see the secrets I tucked into the game. 💜&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="canvas-ctr" id="gameWrap"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;canvas id="game"&gt;&lt;/canvas&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="hud" aria-hidden="true"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="pill" id="score"&gt;Roses: 0&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="pill" id="best"&gt;Best: 0&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="controls" id="controls"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="dpad" id="dpad" aria-hidden="true"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button id="u" style="grid-column:2;grid-row:1;"&gt;▲&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button id="l" style="grid-column:1;grid-row:2;"&gt;◀&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button id="c" class="invisible" style="grid-column:2;grid-row:2;"&gt;&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button id="r" style="grid-column:3;grid-row:2;"&gt;▶&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button id="d" style="grid-column:2;grid-row:3;"&gt;▼&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="display:flex;gap:8px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button class="btn" id="pauseBtn"&gt;⏸ Pause&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;button class="btn" id="restartBtn"&gt;↻ Restart&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="note"&gt;Symbolism: 🩸 Dexter — careful, beautiful darkness. 🦋 Thirteen — chaotic youth and transformation. Both appear as special items.&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1">/* ======= Mobile Snake-like Game with emoji player, touch/swipe + D-pad =======</p>
+<p class="p1"><span class="Apple-converted-space">   </span>- Canvas-rendered, responsive, devicePixelRatio aware</p>
+<p class="p1"><span class="Apple-converted-space">   </span>- Player: black-haired girl emoji 👩‍🦱 chases roses 🌹</p>
+<p class="p1"><span class="Apple-converted-space">   </span>- Special items: 🩸 (Dexter symbolism) and 🦋 (Thirteen symbolism)</p>
+<p class="p1"><span class="Apple-converted-space">   </span>- Swipe detection + on-screen dpad (both enabled)</p>
+<p class="p1"><span class="Apple-converted-space">   </span>- Pause, restart, score, best</p>
+<p class="p1"><span class="Apple-converted-space">   </span>- Gentle sound with WebAudio</p>
+<p class="p1">========================================================================= */</p>
+<p class="p2"><br></p>
+<p class="p1">const canvas = document.getElementById('game');</p>
+<p class="p1">const wrap = document.getElementById('gameWrap');</p>
+<p class="p1">const ctx = canvas.getContext('2d', { alpha: true });</p>
+<p class="p2"><br></p>
+<p class="p1">let DPR = Math.max(1, window.devicePixelRatio || 1);</p>
+<p class="p2"><br></p>
+<p class="p1">function resizeCanvas() {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>// Fill container, keep internal resolution high for crisp emoji</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const rect = wrap.getBoundingClientRect();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>canvas.style.width = rect.width + 'px';</p>
+<p class="p1"><span class="Apple-converted-space">  </span>canvas.style.height = rect.height + 'px';</p>
+<p class="p1"><span class="Apple-converted-space">  </span>canvas.width = Math.floor(rect.width * DPR);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>canvas.height = Math.floor(rect.height * DPR);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.setTransform(DPR, 0, 0, DPR, 0, 0);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>// rebuild grid based on new size</p>
+<p class="p1"><span class="Apple-converted-space">  </span>rebuildGrid();</p>
+<p class="p1">}</p>
+<p class="p1">window.addEventListener('resize', () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>DPR = Math.max(1, window.devicePixelRatio || 1);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>resizeCanvas();</p>
+<p class="p1">});</p>
+<p class="p1">resizeCanvas();</p>
+<p class="p2"><br></p>
+<p class="p1">/* Game variables */</p>
+<p class="p1">let gridCols = 12, gridRows = 20; // base, updated in rebuildGrid</p>
+<p class="p1">let cellW = 24, cellH = 24;</p>
+<p class="p2"><br></p>
+<p class="p1">function rebuildGrid(){</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const cw = canvas.width / DPR;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const ch = canvas.height / DPR;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>// choose a grid so cells are a comfortable touch size (~28-40px)</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const preferred = Math.max(22, Math.min(40, Math.floor(Math.min(cw/10, ch/18))));</p>
+<p class="p1"><span class="Apple-converted-space">  </span>cellW = cellH = preferred;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>gridCols = Math.floor(cw / cellW);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>gridRows = Math.floor(ch / cellH);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>// ensure minimums</p>
+<p class="p1"><span class="Apple-converted-space">  </span>gridCols = Math.max(8, gridCols);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>gridRows = Math.max(12, gridRows);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* Player (the "snake head" mechanic) */</p>
+<p class="p1">let player = {</p>
+<p class="p1"><span class="Apple-converted-space">  </span>x: 0, y: 0,</p>
+<p class="p1"><span class="Apple-converted-space">  </span>dirX: 1, dirY: 0,</p>
+<p class="p1"><span class="Apple-converted-space">  </span>tail: [], // array of positions</p>
+<p class="p1"><span class="Apple-converted-space">  </span>maxTail: 1</p>
+<p class="p1">};</p>
+<p class="p2"><br></p>
+<p class="p1">/* Items */</p>
+<p class="p1">let rose = { x: 0, y: 0 };</p>
+<p class="p1">let special = null; // {x,y,type}</p>
+<p class="p1">let score = 0;</p>
+<p class="p1">let best = 0;</p>
+<p class="p2"><br></p>
+<p class="p1">/* Gameplay tuning */</p>
+<p class="p1">let baseTick = 10; // lower = faster; used in frame count threshold</p>
+<p class="p1">let tick = baseTick;</p>
+<p class="p1">let frameCount = 0;</p>
+<p class="p1">let paused = false;</p>
+<p class="p2"><br></p>
+<p class="p1">/* audio setup (simple collect sound) */</p>
+<p class="p1">let audioCtx = null;</p>
+<p class="p1">function ensureAudio(){</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (!audioCtx) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>audioCtx = new (window.AudioContext || window.webkitAudioContext)();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1">}</p>
+<p class="p1">function playTone(freq=440, duration=0.08, type='sine'){</p>
+<p class="p1"><span class="Apple-converted-space">  </span>try{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ensureAudio();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const o = audioCtx.createOscillator();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const g = audioCtx.createGain();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>o.type = type;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>o.frequency.value = freq;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>g.gain.value = 0.06;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>o.connect(g); g.connect(audioCtx.destination);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>o.start();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>o.stop(audioCtx.currentTime + duration);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}catch(e){ /* audio may be blocked until user gesture */ }</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* Initialize positions */</p>
+<p class="p1">function randCell(){</p>
+<p class="p1"><span class="Apple-converted-space">  </span>return {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>x: Math.floor(Math.random()*gridCols),</p>
+<p class="p1"><span class="Apple-converted-space">    </span>y: Math.floor(Math.random()*gridRows)</p>
+<p class="p1"><span class="Apple-converted-space">  </span>};</p>
+<p class="p1">}</p>
+<p class="p1">function placePlayer(){</p>
+<p class="p1"><span class="Apple-converted-space">  </span>player.x = Math.floor(gridCols/2);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>player.y = Math.floor(gridRows/2);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>player.dirX = 1; player.dirY = 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>player.tail = [];</p>
+<p class="p1"><span class="Apple-converted-space">  </span>player.maxTail = 1;</p>
+<p class="p1">}</p>
+<p class="p1">function placeRose(){</p>
+<p class="p1"><span class="Apple-converted-space">  </span>// avoid placing on the player or tail</p>
+<p class="p1"><span class="Apple-converted-space">  </span>do {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>rose = randCell();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>} while (collidesWithTail(rose.x, rose.y) || (rose.x===player.x &amp;&amp; rose.y===player.y));</p>
+<p class="p1">}</p>
+<p class="p1">function maybeSpawnSpecial(){</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (Math.random() &lt; 0.12 &amp;&amp; !special){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const loc = randCell();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (!collidesWithTail(loc.x, loc.y) &amp;&amp; (loc.x!==player.x || loc.y!==player.y)){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>special = { x: loc.x, y: loc.y, type: Math.random() &lt; 0.5 ? 'dexter' : 'thirteen' };</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">function collidesWithTail(x,y){</p>
+<p class="p1"><span class="Apple-converted-space">  </span>for (let p of player.tail) if (p.x===x &amp;&amp; p.y===y) return true;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>return false;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* game state control */</p>
+<p class="p1">function resetGame(){</p>
+<p class="p1"><span class="Apple-converted-space">  </span>score = 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>tick = baseTick;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>placePlayer();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>placeRose();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>special = null;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>frameCount = 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>paused = false;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById('score').textContent = `Roses: ${score}`;</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* move update */</p>
+<p class="p1">function step(){</p>
+<p class="p1"><span class="Apple-converted-space">  </span>player.x += player.dirX;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>player.y += player.dirY;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>// wrap edges</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (player.x &lt; 0) player.x = gridCols - 1;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (player.x &gt;= gridCols) player.x = 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (player.y &lt; 0) player.y = gridRows - 1;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (player.y &gt;= gridRows) player.y = 0;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// insert head into tail list</p>
+<p class="p1"><span class="Apple-converted-space">  </span>player.tail.unshift({ x: player.x, y: player.y });</p>
+<p class="p1"><span class="Apple-converted-space">  </span>while (player.tail.length &gt; player.maxTail) player.tail.pop();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// collected rose?</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (player.x === rose.x &amp;&amp; player.y === rose.y) {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>score++;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>player.maxTail++;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>placeRose();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>maybeSpawnSpecial();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>playTone(880,0.06,'triangle');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('score').textContent = `Roses: ${score}`;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (score &gt; best) { best = score; document.getElementById('best').textContent = `Best: ${best}`; }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// special collision</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (special &amp;&amp; player.x === special.x &amp;&amp; player.y === special.y){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (special.type === 'dexter'){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>// flash red background briefly and small tail boost</p>
+<p class="p1"><span class="Apple-converted-space">      </span>flashBg('#6b0000', 250);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>player.maxTail += 1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>playTone(200,0.16,'sawtooth');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>} else if (special.type === 'thirteen'){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>// speed up and bonus tail</p>
+<p class="p1"><span class="Apple-converted-space">      </span>tick = Math.max(4, tick - 2);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>player.maxTail += 2;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>playTone(1200,0.08,'square');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>setTimeout(()=&gt;{ tick = baseTick; }, 6000); // revert after a bit</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>special = null;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// self-collision -&gt; reset to tender restart</p>
+<p class="p1"><span class="Apple-converted-space">  </span>for (let i=1;i&lt;player.tail.length;i++){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (player.tail[i].x === player.x &amp;&amp; player.tail[i].y === player.y){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>// gentle restart with romantic message: reset score but keep best</p>
+<p class="p1"><span class="Apple-converted-space">      </span>playTone(120,0.14,'sine');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>resetGame();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>break;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* visual helpers */</p>
+<p class="p1">function drawRoundedRect(x,y,w,h,r){</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.beginPath();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.moveTo(x+r,y);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.arcTo(x+w,y,x+w,y+h,r);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.arcTo(x+w,y+h,x,y+h,r);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.arcTo(x,y+h,x,y,r);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.arcTo(x,y,x+w,y,r);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.closePath();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.fill();</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* flash background */</p>
+<p class="p1">let flashTimeout = null;</p>
+<p class="p1">function flashBg(color, ms=250){</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const prev = document.body.style.background;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.body.style.background = color;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (flashTimeout) clearTimeout(flashTimeout);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>flashTimeout = setTimeout(()=&gt;{ document.body.style.background = prev; }, ms);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* render loop */</p>
+<p class="p1">function render(){</p>
+<p class="p1"><span class="Apple-converted-space">  </span>// clear with semi-transparent to create a soft trail effect</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.clearRect(0,0,canvas.width,canvas.height);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// background embellishments (tulip corners)</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const cw = canvas.width / DPR, ch = canvas.height / DPR;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>// draw subtle vignette</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const g = ctx.createLinearGradient(0,0,0,ch);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>g.addColorStop(0, 'rgba(0,0,0,0.04)');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>g.addColorStop(1,'rgba(0,0,0,0.08)');</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.fillStyle = g;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.fillRect(0,0,cw,ch);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// grid cell size for draw</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const cellWpx = (cw / gridCols);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const cellHpx = (ch / gridRows);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// draw rose</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.font = `${Math.floor(cellHpx*0.95)}px serif`;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.textAlign = 'left';</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.textBaseline = 'top';</p>
+<p class="p1"><span class="Apple-converted-space">  </span>// subtle shadow</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.shadowColor = 'rgba(0,0,0,0.35)';</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.shadowBlur = 4;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// Draw special if present</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (special){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const sx = special.x*cellWpx + cellWpx*0.06;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const sy = special.y*cellHpx + cellHpx*0.02;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let glyph = special.type === 'dexter' ? '🩸' : '🦋';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// animated pulse</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ctx.save();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ctx.translate(sx, sy);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ctx.font = `${Math.floor(cellHpx*1.1)}px serif`;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ctx.fillText(glyph, 0, 0);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ctx.restore();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// draw rose</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.fillStyle = '#fff';</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.font = `${Math.floor(cellHpx*0.95)}px serif`;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.fillText('🌹', rose.x*cellWpx + cellWpx*0.06, rose.y*cellHpx + cellHpx*0.02);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// draw tail and player (girl emoji)</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.font = `${Math.floor(cellHpx*0.95)}px serif`;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>for (let i=0;i&lt;player.tail.length;i++){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const p = player.tail[i];</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const x = p.x*cellWpx + cellWpx*0.06;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const y = p.y*cellHpx + cellHpx*0.02;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// tail - small rose buds or purple petals to show length</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (i &lt; player.tail.length - 1){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>// use small tulip glyph occasionally</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ctx.fillText(i % 2 === 0 ? '🌷' : '💜', x, y);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>// head: black-haired girl</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ctx.fillText('👩‍🦱', x, y);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>// subtle heart overlay for head</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ctx.fillStyle = 'rgba(255,102,178,0.08)';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ctx.fillRect(x, y, cellWpx*0.92, cellHpx*0.92);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>ctx.fillStyle = '#fff';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// overlay decorative tulips in corners (canvas-based)</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.shadowBlur = 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.font = `${Math.floor(cellHpx*0.9)}px serif`;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.fillText('🌷', 6, 6);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>ctx.fillText('🌷', cw - cellWpx*0.85, ch - cellHpx*0.95);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// optional: small caption about symbolism when special spawns</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (special){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ctx.font = '13px system-ui';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ctx.fillStyle = 'rgba(255,255,255,0.9)';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const text = special.type === 'dexter' ? 'Dexter nod — beautiful darkness' : 'Thirteen nod — wild transformation';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>ctx.fillText(text, 10, ch - 28);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* main loop using requestAnimationFrame but advancing logical ticks by frameCount */</p>
+<p class="p1">function loop(){</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (!paused){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>frameCount++;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (frameCount &gt;= tick){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>frameCount = 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>step();</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>render();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>requestAnimationFrame(loop);</p>
+<p class="p1">}</p>
+<p class="p2"><br></p>
+<p class="p1">/* ===== input: swipe detection ===== */</p>
+<p class="p1">let touchStartX = null, touchStartY = null;</p>
+<p class="p1">let lastTouchTime = 0;</p>
+<p class="p1">const SWIPE_THRESHOLD = 20; // pixels</p>
+<p class="p2"><br></p>
+<p class="p1">canvas.addEventListener('touchstart', (e)=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const t = e.touches[0];</p>
+<p class="p1"><span class="Apple-converted-space">  </span>touchStartX = t.clientX;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>touchStartY = t.clientY;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>lastTouchTime = Date.now();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>// resume audio on first user gesture if suspended</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (audioCtx &amp;&amp; audioCtx.state === 'suspended') audioCtx.resume();</p>
+<p class="p1">}, {passive:true});</p>
+<p class="p2"><br></p>
+<p class="p1">canvas.addEventListener('touchmove', (e)=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">  </span>// prevent scroll</p>
+<p class="p1"><span class="Apple-converted-space">  </span>e.preventDefault();</p>
+<p class="p1">}, {passive:false});</p>
+<p class="p2"><br></p>
+<p class="p1">canvas.addEventListener('touchend', (e)=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const t = e.changedTouches[0];</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (touchStartX === null) return;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const dx = t.clientX - touchStartX;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const dy = t.clientY - touchStartY;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const dt = Date.now() - lastTouchTime;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>touchStartX = null;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (Math.abs(dx) &lt; SWIPE_THRESHOLD &amp;&amp; Math.abs(dy) &lt; SWIPE_THRESHOLD) return;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (Math.abs(dx) &gt; Math.abs(dy)){</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (dx &gt; 0) setDirection(1,0);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>else setDirection(-1,0);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (dy &gt; 0) setDirection(0,1);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>else setDirection(0,-1);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1">});</p>
+<p class="p2"><br></p>
+<p class="p1">/* optional on-screen dpad */</p>
+<p class="p1">function setDirection(x,y){</p>
+<p class="p1"><span class="Apple-converted-space">  </span>// prevent 180-degree immediate reversal</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (player.dirX === -x &amp;&amp; player.dirY === -y) return;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>player.dirX = x; player.dirY = y;</p>
+<p class="p1">}</p>
+<p class="p1">document.getElementById('u').addEventListener('touchstart', (e)=&gt;{ e.preventDefault(); setDirection(0,-1); }, {passive:false});</p>
+<p class="p1">document.getElementById('d').addEventListener('touchstart', (e)=&gt;{ e.preventDefault(); setDirection(0,1); }, {passive:false});</p>
+<p class="p1">document.getElementById('l').addEventListener('touchstart', (e)=&gt;{ e.preventDefault(); setDirection(-1,0); }, {passive:false});</p>
+<p class="p1">document.getElementById('r').addEventListener('touchstart', (e)=&gt;{ e.preventDefault(); setDirection(1,0); }, {passive:false});</p>
+<p class="p2"><br></p>
+<p class="p1">/* keyboard arrow support for desktop/testing */</p>
+<p class="p1">window.addEventListener('keydown', (e)=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (e.key === 'ArrowUp') setDirection(0,-1);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (e.key === 'ArrowDown') setDirection(0,1);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (e.key === 'ArrowLeft') setDirection(-1,0);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (e.key === 'ArrowRight') setDirection(1,0);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>// space toggles pause</p>
+<p class="p1"><span class="Apple-converted-space">  </span>if (e.code === 'Space') { paused = !paused; document.getElementById('pauseBtn').textContent = paused ? '▶︎ Resume':'⏸ Pause'; }</p>
+<p class="p1">});</p>
+<p class="p2"><br></p>
+<p class="p1">/* UI buttons */</p>
+<p class="p1">document.getElementById('pauseBtn').addEventListener('click', ()=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">  </span>paused = !paused;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById('pauseBtn').textContent = paused ? '▶︎ Resume' : '⏸ Pause';</p>
+<p class="p1">});</p>
+<p class="p1">document.getElementById('restartBtn').addEventListener('click', ()=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">  </span>resetGame();</p>
+<p class="p1">});</p>
+<p class="p2"><br></p>
+<p class="p1">/* initial setup and start */</p>
+<p class="p1">placePlayer();</p>
+<p class="p1">placeRose();</p>
+<p class="p1">maybeSpawnSpecial();</p>
+<p class="p1">resetGame();</p>
+<p class="p1">loop();</p>
+<p class="p2"><br></p>
+<p class="p1">/* periodically try to spawn specials */</p>
+<p class="p1">setInterval(()=&gt;{ if (!paused) maybeSpawnSpecial(); }, 1800);</p>
+<p class="p2"><br></p>
+<p class="p1">/* ensure canvas sizing on load */</p>
+<p class="p1">setTimeout(resizeCanvas, 120);</p>
+<p class="p2"><br></p>
+<p class="p1">/* Touch: ensure first tap unlocks audio */</p>
+<p class="p1">wrap.addEventListener('touchstart', function unlockAudio(){</p>
+<p class="p1"><span class="Apple-converted-space">  </span>try { ensureAudio(); if (audioCtx &amp;&amp; audioCtx.state === 'suspended') audioCtx.resume(); } catch(e){}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>wrap.removeEventListener('touchstart', unlockAudio);</p>
+<p class="p1">}, {passive:true});</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
